@@ -1,0 +1,6 @@
+{
+    "random_seed": 2025,
+    "no_trials": 100,
+    "fast_window": [3, 9],
+    "stop_pct": [0.5, 3.0]
+}
